@@ -41,7 +41,7 @@ jobs:
       - name: Commit
         run: |
           git config --global user.email "${{ secrets.GIT_USER_EMAIL }}"
-          git config --global user.name dawningnow
+          git config --global user.name dawn-cs
           git add news.html
           git commit -m "Daily News(`date +'%Y-%m-%d'`)\n\n"
 
